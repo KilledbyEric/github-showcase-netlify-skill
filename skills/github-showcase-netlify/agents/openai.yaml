@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub 项目展示站发布"
+  short_description: "整理 GitHub 项目并发布到 Netlify"
+  default_prompt: "使用 $github-showcase-netlify 帮我把 GitHub 项目展示网站更新并发布到 Netlify。"
